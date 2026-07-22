@@ -15,3 +15,5 @@ The operating environment, experimental datasets and GPU configuration requireme
 Compared with the original BI-DiffSR model in the above open-source repository, the main modification of this work is implemented in the file path: BI-DiffSR/BI-DiffSR-main/diffglv/models/BI_DiffSR_model.py.
 
 We also provide the complete running file BI-DiffSR-run.ipynb, which can be modified and executed according to the actual local operating environment.
+
+We sincerely appreciate the model resources provided by https://github.com/zhengchen1999/BI-DiffSR.
